@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>I'm Labels (?)</title>
+    <meta name="description" content="A minimalist, scroll-driven typographic story animated with AOS." />
+    <meta name="theme-color" content="#FAFAFA" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,200;0,400;0,600;0,700;1,200;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div id="bg-planes" aria-hidden="true">
+      <div class="plane" id="plane-0" data-depth="0.20">
+        <span class="bg-label">creative technologist</span>
+        <span class="bg-label">musician</span>
+        <span class="bg-label">developer</span>
+      </div>
+      <div class="plane" id="plane-1" data-depth="0.35">
+        <span class="bg-label">photographer</span>
+        <span class="bg-label">sound designer</span>
+        <span class="bg-label">performer</span>
+      </div>
+      <div class="plane" id="plane-2" data-depth="0.50">
+        <span class="bg-label">writer</span>
+        <span class="bg-label">poet</span>
+        <span class="bg-label">audio engineer</span>
+      </div>
+      <div class="plane" id="plane-3" data-depth="0.70">
+        <span class="bg-label">interdisciplinary artist</span>
+        <span class="bg-label">director</span>
+        <span class="bg-label">actor</span>
+      </div>
+      <div class="plane" id="plane-4" data-depth="0.90">
+        <span class="bg-label">researcher</span>
+        <span class="bg-label">playwright</span>
+        <span class="bg-label">event producer</span>
+      </div>
+    </div>
+
+    <main id="content" role="main">
+      <div class="scene scene--prologue center align-left" data-aos="fade-up" data-aos-duration="900">
+        <h1 class="center-title">I'm a human being (?)</h1>
+      </div>
+      <div class="scene scene--prologue center align-center" data-aos="flip-up" data-aos-duration="900">
+        <h1 class="center-title">I'm a man.</h1>
+      </div>
+      <div class="scene scene--prologue center align-right" data-aos="zoom-in" data-aos-duration="900">
+        <h1 class="center-title">I'm Chinese.</h1>
+      </div>
+      <div class="scene scene--prologue center align-left" data-aos="fade-up" data-aos-duration="900">
+        <h1 class="center-title">I'm ...</h1>
+      </div>
+
+      <div id="roles-start" class="anchor" aria-hidden="true"></div>
+
+      <div class="scene scene--role center align-left" data-aos="fade-up" data-aos-duration="900">
+        <h2 class="role-line">I'm a creative technologist.</h2>
+      </div>
+      <div class="scene scene--role center align-right" data-aos="fade-right" data-aos-duration="900">
+        <h2 class="role-line">I'm a music producer.</h2>
+      </div>
+      <div class="scene scene--role center align-center" data-aos="flip-left" data-aos-duration="900">
+        <h2 class="role-line">I'm an interdisciplinary artist.</h2>
+      </div>
+      <div class="scene scene--role center align-left" data-aos="zoom-in-up" data-aos-duration="900">
+        <h2 class="role-line">I'm a musician.</h2>
+      </div>
+      <div class="scene scene--role center align-right" data-aos="fade-left" data-aos-duration="900">
+        <h2 class="role-line">I'm a developer.</h2>
+      </div>
+      <div class="scene scene--role center align-center" data-aos="fade-up" data-aos-duration="900">
+        <h2 class="role-line">I'm a guitarist.</h2>
+      </div>
+      <div class="scene scene--role center align-left" data-aos="flip-up" data-aos-duration="900">
+        <h2 class="role-line">I'm a performer.</h2>
+      </div>
+      <div class="scene scene--role center align-right" data-aos="zoom-in" data-aos-duration="900">
+        <h2 class="role-line">I'm an audio engineer.</h2>
+      </div>
+      <div class="scene scene--role center align-center" data-aos="fade-right" data-aos-duration="900">
+        <h2 class="role-line">I'm a sound designer.</h2>
+      </div>
+      <div class="scene scene--role center align-left" data-aos="zoom-out" data-aos-duration="900">
+        <h2 class="role-line">I'm a photographer.</h2>
+      </div>
+      <div class="scene scene--role center align-right" data-aos="flip-right" data-aos-duration="900">
+        <h2 class="role-line">I'm a writer.</h2>
+      </div>
+      <div class="scene scene--role center align-center" data-aos="fade-up" data-aos-duration="900">
+        <h2 class="role-line">I'm a poet.</h2>
+      </div>
+
+      <div class="scene scene--center center align-left" id="center-im" data-aos="fade-up" data-aos-duration="900">
+        <h1 class="center-title">I'm ...</h1>
+      </div>
+      <div class="scene scene--center center align-right" id="center-im-not" data-aos="flip-left" data-aos-duration="900">
+        <h1 class="center-title">I'm Not ...</h1>
+      </div>
+
+      <div class="scene scene--finale center align-center" id="finale" data-aos="zoom-in" data-aos-duration="1000">
+        <div id="clear-trigger" class="anchor" aria-hidden="true"></div>
+        <h1 class="center-title final-title">I'm becoming as being.</h1>
+      </div>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/parallax.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+  
+</html>
+
+
